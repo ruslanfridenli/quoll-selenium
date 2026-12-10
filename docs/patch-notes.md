@@ -20,3 +20,4 @@
 - patch 3 — quoll selenium — php stats cli
 - patch 4 — quoll selenium — php stats cli
 - patch 5 — quoll selenium — php stats cli
+- patch 6 — quoll selenium — php stats cli
