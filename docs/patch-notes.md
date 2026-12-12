@@ -82,3 +82,4 @@
 - patch 1 — quoll selenium — php stats cli
 - patch 2 — quoll selenium — php stats cli
 - patch 3 — quoll selenium — php stats cli
+- patch 4 — quoll selenium — php stats cli
